@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  text-align: left;
+  color: #172033;
+  background: #f4f7fb;
+}
+
+.auth-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(52, 120, 246, 0.13), transparent 34%),
+    radial-gradient(ellipse at 88% 88%, rgba(37, 190, 156, 0.12), transparent 32%),
+    #f4f7fb;
+}
+
+.admin-screen {
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(217, 153, 47, 0.14), transparent 34%),
+    radial-gradient(ellipse at 88% 88%, rgba(74, 90, 121, 0.12), transparent 32%),
+    #f5f6f8;
+}
+
+.auth-card {
+  width: min(100%, 480px);
+  padding: 42px;
+  border: 1px solid #e6eaf0;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(27, 45, 76, 0.12);
+}
+
+.chooser-card {
+  width: min(100%, 560px);
+}
+
+.auth-brand {
+  margin-bottom: 26px;
+  color: #2663d8;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.auth-card h1 {
+  margin: 0 0 8px;
+  color: #172033;
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+  line-height: 1.2;
+}
+
+.auth-intro {
+  margin: 0 0 28px;
+  color: #68758a;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.login-options {
+  display: grid;
+  gap: 14px;
+}
+
+.login-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  border: 1px solid #e5eaf2;
+  border-radius: 14px;
+  color: #172033;
+  text-decoration: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.login-option:hover {
+  transform: translateY(-2px);
+  border-color: #9ab9f3;
+  box-shadow: 0 8px 22px rgba(38, 99, 216, 0.1);
+}
+
+.admin-option:hover {
+  border-color: #d7b26c;
+  box-shadow: 0 8px 22px rgba(164, 117, 34, 0.1);
+}
+
+.option-mark,
+.auth-badge {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: #eaf1ff;
+  color: #2663d8;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.admin-option .option-mark,
+.admin-badge {
+  background: #fff4dc;
+  color: #9b6b16;
+}
+
+.login-option strong,
+.login-option small {
+  display: block;
+}
+
+.login-option strong {
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.login-option small {
+  color: #738096;
+  font-size: 13px;
+}
+
+.option-arrow {
+  margin-left: auto;
+  color: #8a96a9;
+  font-size: 22px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: #58708f;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.back-link:hover,
+.switch-login a {
+  color: #2663d8;
+}
+
+.auth-badge {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+
+.login-form {
+  display: grid;
+  gap: 10px;
+}
+
+.login-form label {
+  margin-top: 7px;
+  color: #344158;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.login-form input,
+.login-form select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid #dce2eb;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  color: #172033;
+  font: inherit;
+  font-size: 15px;
+}
+
+.login-form input:focus,
+.login-form select:focus {
+  border-color: #6b98ed;
+  box-shadow: 0 0 0 3px rgba(38, 99, 216, 0.12);
+}
+
+.login-error {
+  margin-top: 4px;
+  color: #b42318;
+  font-size: 14px;
+}
+
+.sign-in-button {
+  min-height: 49px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #2663d8;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.admin-button {
+  background: #8a611b;
+}
+
+.sign-in-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.switch-login {
+  margin-top: 24px;
+  color: #68758a;
+  font-size: 14px;
+  text-align: center;
+}
+
+.switch-login a {
+  font-weight: 650;
+  text-decoration: none;
+}
+
+@media (max-width: 520px) {
+  .auth-card {
+    padding: 30px 24px;
+    border-radius: 18px;
+  }
+
+  .auth-card h1 {
+    font-size: 26px;
+  }
+}

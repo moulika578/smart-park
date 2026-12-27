@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../Users/mouli/OneDrive/Desktop/test/smart-parking-system"
+		},
+		{
+			"path": "../../backend"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "smart-parking-system"
+	}
+}

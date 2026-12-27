@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Parking</title>
+    <script>
+      function showError(text) {
+        const box = document.createElement("pre");
+        box.style.cssText = "color:red;padding:16px;white-space:pre-wrap;font-size:16px";
+        box.textContent = text;
+        document.documentElement.appendChild(box);
+      }
+      window.addEventListener("error", (e) => showError(e.message));
+      window.addEventListener("unhandledrejection", (e) => showError(String(e.reason)));
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
