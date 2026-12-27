@@ -1,7 +1,7 @@
 export async function api(path, { method = "GET", body } = {}) {
   const token = localStorage.getItem("ps_token");
 
-  const response = await fetch(`/api${path}`, {
+  const response = await fetch(`${import.meta.env.VITE_API_URL || ''}/api${path}`,  {
     method,
     headers: {
       ...(body && { "Content-Type": "application/json" }),
